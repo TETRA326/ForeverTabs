@@ -1,0 +1,27 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+
+[[mods]]
+modId="forevertabs"
+version="${mod_version}"
+displayName="Forever Tabs"
+displayTest="IGNORE_ALL_VERSION"
+description='''Sectioned creative tabs with banners, configured from config/forevertabs/tabs.json.'''
+
+[[mixins]]
+config="forevertabs.mixins.json"
+
+[[dependencies.forevertabs]]
+modId="neoforge"
+type="required"
+versionRange="[21.1,)"
+ordering="NONE"
+side="CLIENT"
+
+[[dependencies.forevertabs]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="CLIENT"

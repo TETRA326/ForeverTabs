@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.forevertabs.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "CreativeModeTabAccessor",
+    "CreativeModeTabsAccessor",
+    "CreativeModeTabsMixin",
+    "CreativeScreenAccessor"
+  ],
+  "injectors": { "defaultRequire": 1 }
+}
