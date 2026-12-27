@@ -11,6 +11,9 @@ Client-side NeoForge 1.21.1 mod that rebuilds the creative inventory from a JSON
 
 Config lives in `config/forevertabs/` (`tabs.json`, `banners/`, `dump.txt`). See [`src/main/resources/forevertabs/README.txt`](src/main/resources/forevertabs/README.txt) for the full format.
 
+## Download
+Modrinth is coming soon. You can download the [Latest Release here](https://github.com/TETRA326/ForeverTabs/releases/latest)
+
 ## Building
 
 GitHub Actions builds every push; the jar is attached to each run as an artifact and to every published release.
